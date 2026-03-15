@@ -21,11 +21,10 @@ const ServiceActivation = () => {
             {steps.map((label, i) => (
               <div key={label} className="flex flex-col items-center z-10 flex-1">
                 <div
-                  className={`w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full border-2 ${
-                    i === 0
-                      ? "bg-black border-black"
-                      : "bg-white border-gray-400"
-                  }`}
+                  className={`w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full border-2 ${i === 0
+                    ? "bg-black border-black"
+                    : "bg-white border-gray-400"
+                    }`}
                 />
                 <span className="text-[10px] sm:text-[11px] text-gray-500 mt-2 text-center leading-tight max-w-[80px]">
                   {label}
@@ -34,7 +33,7 @@ const ServiceActivation = () => {
             ))}
 
             {/* Connector line */}
-            <div className="absolute top-1.5 sm:top-[7px] left-[10%] right-[10%] h-px bg-gray-300 z-0" />
+            <div className="absolute top-1.5 sm:top-[7px] left-[10%] right-[10%] h-px bg-black z-0" />
           </div>
         </div>
 
@@ -56,7 +55,7 @@ const ServiceActivation = () => {
           <div className="px-8 py-8 text-left">
 
             {/* Badge */}
-            <span className="inline-block text-sm bg-gray-100 text-black border px-2 py-1 mb-6 rounded">
+            <span className="inline-block text-sm bg-gray-100 text-black border-none px-2 py-1 mb-6 rounded">
               Activation needed
             </span>
 
@@ -103,17 +102,17 @@ const ServiceActivation = () => {
                 Activate your service
               </h2>
 
-              <p className="text-gray-500 mb-3">
+              <p className="text-black-500 text-sm mb-3">
                 Before you start,
               </p>
 
-              <ul className="space-y-2">
-                <li className="flex gap-2 text-gray-700">
+              <ul className="space-y-2 p-2">
+                <li className="flex gap-2 text-black-700">
                   <span className="w-2 h-2 bg-red-500 rounded-full mt-2"></span>
                   Make sure you have the device you want to connect
                 </li>
 
-                <li className="flex gap-2 text-gray-700">
+                <li className="flex gap-2 text-black-700">
                   <span className="w-2 h-2 bg-red-500 rounded-full mt-2"></span>
                   It's connected to wifi
                 </li>
@@ -141,8 +140,7 @@ const ServiceActivation = () => {
 
               <p className="text-sm text-gray-600 mb-4">
                 Carriers often lock phones you buy through them so they only
-                work on their network. You can usually request an unlock once
-                your contract ends.
+                work on their network.<br /> You can usually request an unlock once your contract ends..
               </p>
 
               <p className="font-bold text-gray-800 mb-1">
@@ -150,8 +148,8 @@ const ServiceActivation = () => {
               </p>
 
               <p className="text-sm text-gray-600">
-                Contact your current carrier and ask about unlocking. Most
-                carriers will unlock your device if it's paid off and not
+                Contact your current carrier and ask about unlocking.
+                Most carriers will unlock your device if it's paid off and not
                 under contract.
               </p>
 
